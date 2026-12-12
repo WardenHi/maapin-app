@@ -58,7 +58,7 @@ class PageController extends Controller
         $cred = $r->validate(['email'=>'required|email','password'=>'required']);
         if (!Auth::attempt($cred)) return back()->withErrors(['email'=>'Email atau kata sandi salah.'])->onlyInput('email');
         $r->session()->regenerate();
-        return redirect()->intended('/');
+        return redirect()->intended('/dashboard');
     }
     public function logout(Request $r) { Auth::logout(); $r->session()->invalidate(); $r->session()->regenerateToken(); return redirect('/'); }
 }

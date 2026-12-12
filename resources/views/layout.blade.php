@@ -22,7 +22,7 @@ button,.btn{font:inherit;background:#23378f;color:#fff;border:0;border-radius:6p
 <script>if (innerWidth <= 760 || localStorage.getItem('menu') === 'tutup') document.body.classList.add('tutup');</script>
 @php $link = fn($path, $label) => '<a href="/'.$path.'"'.(request()->is($path ?: '/', $path.'/*') ? ' aria-current="page"' : '').'>'.e($label).'</a>'; @endphp
 <aside id="menu"><a class="brand" href="/">MAAPIN</a>
-{!! $link('', 'Beranda') !!}{!! $link('bukti', 'Dokumen bukti') !!}{!! $link('profil-dosen', 'Profil dosen') !!}
+{!! $link('dashboard', 'Beranda') !!}{!! $link('bukti', 'Dokumen bukti') !!}{!! $link('profil-dosen', 'Profil dosen') !!}
 @auth
 @php $profilSaya = \App\Models\Dosen::where('user_id', auth()->id())->first(); @endphp
 @if($profilSaya){!! $link('profil-dosen/'.$profilSaya->id, 'Profil saya') !!}@endif
@@ -33,7 +33,7 @@ button,.btn{font:inherit;background:#23378f;color:#fff;border:0;border-radius:6p
 @else {!! $link('login', 'Masuk') !!} @endauth
 </aside>
 <main>
-<div class="row topbar noprint"><button type="button" id="toggle" aria-controls="menu">☰ Menu</button>@unless(request()->is('/'))<a href="/">Kembali ke beranda</a>@endunless</div>
+<div class="row topbar noprint"><button type="button" id="toggle" aria-controls="menu">☰ Menu</button>@unless(request()->is('dashboard'))<a href="/dashboard">Kembali ke beranda</a>@endunless</div>
 @if(session('ok'))<div class="box" role="status">{{ session('ok') }}</div>@endif
 @if($errors->any())<div class="box err" role="alert">{{ $errors->first() }}</div>@endif
 @yield('isi')

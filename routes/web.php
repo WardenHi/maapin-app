@@ -2,7 +2,8 @@
 use App\Http\Controllers\{CrudController as C, PageController as P};
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', [P::class,'dashboard']);
+Route::get('/', fn () => auth()->check() ? redirect('/dashboard') : view('public.landing'));
+Route::get('/dashboard', [P::class,'dashboard'])->name('dashboard');
 Route::get('/bukti', [P::class,'bukti']);
 Route::get('/profil-dosen', [P::class,'dosen']);
 Route::get('/profil-dosen/{dosen}', [P::class,'profil']);
