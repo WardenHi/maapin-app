@@ -25,56 +25,56 @@ php artisan serve
 
 ## Screenshots
 ### Landing Page
-![alt text](image.png)
+![alt text](image-ss/image.png)
 ### Login Page
-![alt text](image-1.png)
+![alt text](image-ss/image-1.png)
 ### Sidebar
 Sebagai guest
-![alt text](image-2.png)
+![alt text](image-ss/image-2.png)
 Sebagai dosen
-![alt text](image-3.png)
+![alt text](image-ss/image-3.png)
 Sebagai admin
-![alt text](image-4.png)
+![alt text](image-ss/image-4.png)
 ### Beranda Page
-![alt text](image-5.png)
+![alt text](image-ss/image-5.png)
 ### Page Dokumen Bukti Terverifikasi
-![alt text](image-7.png)
+![alt text](image-ss/image-7.png)
 ### Page Profil Dosen
-![alt text](image-8.png)
+![alt text](image-ss/image-8.png)
 ### Page Prodi
-![alt text](image-9.png)
+![alt text](image-ss/image-9.png)
 Tambah data
-![alt text](image-10.png)
+![alt text](image-ss/image-10.png)
 ### Page Butir Akreditasi
-![alt text](image-11.png)
+![alt text](image-ss/image-11.png)
 Tambah data
-![alt text](image-12.png)
+![alt text](image-ss/image-12.png)
 ### Page Dosen
-![alt text](image-13.png)
+![alt text](image-ss/image-13.png)
 Tambah data
-![alt text](image-14.png)
+![alt text](image-ss/image-14.png)
 ### Page Tenaga Kependidikan
-![alt text](image-15.png)
+![alt text](image-ss/image-15.png)
 Tambah data
-![alt text](image-16.png)
+![alt text](image-ss/image-16.png)
 ### Page Mahasiswa
-![alt text](image-17.png)
+![alt text](image-ss/image-17.png)
 Tambah data
-![alt text](image-18.png)
+![alt text](image-ss/image-18.png)
 ### Page Dokumen Bukti
-![alt text](image-19.png)
+![alt text](image-ss/image-19.png)
 Tambah data
-![alt text](image-20.png)
+![alt text](image-ss/image-20.png)
 Page preview (dokumen hanya untuk contoh)
-![alt text](image-21.png)
+![alt text](image-ss/image-21.png)
 ### Page Akun Pengguna
-![alt text](image-22.png)
+![alt text](image-ss/image-22.png)
 Tambah data
-![alt text](image-23.png)
+![alt text](image-ss/image-23.png)
 ### Page Laporan
-![alt text](image-24.png)
+![alt text](image-ss/image-24.png)
 Fungsi simpan sebagai pdf
-![alt text](image-25.png)
+![alt text](image-ss/image-25.png)
 
 ---
 
