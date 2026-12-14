@@ -1,3 +1,83 @@
+## Tentang Project
+Sistem MAAPIN (Mempermudah Alur Akreditasi dan Proses Identifikasi secara Nirkabel) merupakan sistem yang dibuat dengan tujuan mempermudah alur pengisian persyaratan dan identifikasi dalam proses prosedural akreditasi.
+
+## Latar Belakang
+Untuk sekarang, sistem akreditasi prodi, yaitu proses mengumpulkan data dan mengidentifikasi aspek-aspek yang relevan belum sampai dilakukan dalam software dan masih dilakukan secara manual.
+
+Sistem akan membantu dengan memudahkan akumulasi dan penyetoran data, identifikasi secara surface level terhadap data, dan permonitoran agar data tidak tercecer dan berada dalam satu tempat.
+
+## Identitas Pembuat
+Nama: Rayhan Ilham Rabbani
+NIM: 2505584
+Jurusan: Pendidikan Ilmu Komputer
+Kelas: 3C
+
+## How to run
+Dalam terminal:
+~~~
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan db:seed
+php artisan serve
+~~~
+
+## Screenshots
+### Landing Page
+![alt text](image.png)
+### Login Page
+![alt text](image-1.png)
+### Sidebar
+Sebagai guest
+![alt text](image-2.png)
+Sebagai dosen
+![alt text](image-3.png)
+Sebagai admin
+![alt text](image-4.png)
+### Beranda Page
+![alt text](image-5.png)
+### Page Dokumen Bukti Terverifikasi
+![alt text](image-7.png)
+### Page Profil Dosen
+![alt text](image-8.png)
+### Page Prodi
+![alt text](image-9.png)
+Tambah data
+![alt text](image-10.png)
+### Page Butir Akreditasi
+![alt text](image-11.png)
+Tambah data
+![alt text](image-12.png)
+### Page Dosen
+![alt text](image-13.png)
+Tambah data
+![alt text](image-14.png)
+### Page Tenaga Kependidikan
+![alt text](image-15.png)
+Tambah data
+![alt text](image-16.png)
+### Page Mahasiswa
+![alt text](image-17.png)
+Tambah data
+![alt text](image-18.png)
+### Page Dokumen Bukti
+![alt text](image-19.png)
+Tambah data
+![alt text](image-20.png)
+Page preview (dokumen hanya untuk contoh)
+![alt text](image-21.png)
+### Page Akun Pengguna
+![alt text](image-22.png)
+Tambah data
+![alt text](image-23.png)
+### Page Laporan
+![alt text](image-24.png)
+Fungsi simpan sebagai pdf
+![alt text](image-25.png)
+
+---
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
